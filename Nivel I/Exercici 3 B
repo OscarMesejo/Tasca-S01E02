@@ -1,4 +1,4 @@
-<? php
+<?php
 
 function calcular($num1, $num2, $operacion) {
     if ($operacion == "suma") {

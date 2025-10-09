@@ -1,4 +1,4 @@
-<? php /*indicamos inicio código en PHP*/
+<?php /*indicamos inicio código en PHP*/
 
 /*DECLARACIÓN DE VARIABLES: COMIENZA SIEMPRE CON $*/
 
