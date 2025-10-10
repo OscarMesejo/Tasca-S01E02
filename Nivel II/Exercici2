@@ -14,10 +14,9 @@ function clasificar($media){
     } else if($media <  8000){
         return "El nivel del jugador es intermedio";
     }else{
-        return "El nivel del jugador es profesional"
+        return "El nivel del jugador es profesional";
     }
-
-
+    
     $suma = calcularSuma($puntos1, $puntos2, $puntos3);
     $media = calcularMedia($puntos1, $puntos2, $puntos3);
     $clasificacion = clasificar($media);
